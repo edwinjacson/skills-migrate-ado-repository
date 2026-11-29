@@ -5,7 +5,7 @@ ado_repository_name: "MigrateFromADORepo"
 
 # Update these values before running the bootstrap script
 
-ado_url: "https://dev.azure.com/edwinjacsonkala
+ado_url: "https://dev.azure.com/edwinjacsonkala"
 
 github_org: "edwinjacsonkala"
 target_github_repo_name: "migrated-repo"  # e.g "https://dev.azure.com/edwinjacsonkala"
