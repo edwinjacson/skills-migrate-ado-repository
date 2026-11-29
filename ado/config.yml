@@ -8,5 +8,5 @@ ado_repository_name: "MigrateFromADORepo"
 ado_url: "https://dev.azure.com/edwinjacsonkala
 
 github_org: "edwinjacsonkala"
-target_github_repo_name: "migrated-repo""  # e.g "https://dev.azure.com/edwinjacsonkala"
+target_github_repo_name: "migrated-repo"  # e.g "https://dev.azure.com/edwinjacsonkala"
 
